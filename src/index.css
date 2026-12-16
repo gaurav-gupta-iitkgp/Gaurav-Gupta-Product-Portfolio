@@ -52,6 +52,18 @@
   }
 }
 
+@keyframes walkthrough-blink {
+  0%,
+  100% {
+    color: #0F4C5C;
+    opacity: 1;
+  }
+  50% {
+    color: #B45A32;
+    opacity: 0.4;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

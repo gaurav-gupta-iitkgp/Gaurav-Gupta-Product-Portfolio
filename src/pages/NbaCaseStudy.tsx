@@ -40,7 +40,7 @@ export function NbaCaseStudy({ onNavigate, onInspectMedia }: NbaCaseStudyProps) 
           <button
             type="button"
             onClick={scrollToDemo}
-            className="inline-flex items-center gap-1 font-semibold text-[#0F4C5C] hover:text-[#0B3B48] text-left lg:whitespace-nowrap cursor-pointer"
+            className="inline-flex items-center gap-1 font-semibold text-[#0F4C5C] animate-[walkthrough-blink_1.4s_ease-in-out_infinite] hover:[animation-play-state:paused] hover:text-[#B45A32] text-left lg:whitespace-nowrap cursor-pointer"
           >
             <Play className="h-3 w-3 fill-current shrink-0" aria-hidden="true" />
             <span>1-Min Product Walkthrough</span>

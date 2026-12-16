@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Nordic Petrol & Copper Palette */
+  --color-canvas: #F4F6F7;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #EBF0F2;
+  --color-border-hairline: #D6DFE2;
+
+  --color-petrol: #0F4C5C;
+  --color-petrol-hover: #0B3B48;
+  --color-petrol-soft: #E3F1F2;
+
+  --color-copper: #B45A32;
+  --color-copper-soft: #FBF0EA;
+
+  --color-ink: #102026;
+  --color-ink-muted: #4A626B;
+
+  --color-media-dark: #0B161B;
+  --color-media-border: #1C343D;
+
+  --color-status-success: #0E7C66;
+  --color-status-success-bg: #E6F5F1;
+  --color-status-warning: #B4690E;
+  --color-status-warning-bg: #FDF4E7;
+  --color-status-error: #A62639;
+  --color-status-error-bg: #FBECEF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  /* Subtle accessible focus ring */
+  :focus-visible {
+    outline: 2px solid var(--color-petrol);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

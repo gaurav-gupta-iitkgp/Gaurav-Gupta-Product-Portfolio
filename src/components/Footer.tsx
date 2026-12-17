@@ -10,28 +10,28 @@ interface FooterProps {
 
 export function Footer({ onNavigate, onCopyEmail, emailCopied }: FooterProps) {
   return (
-    <footer className="mt-24 border-t border-[#D6DFE2] bg-[#FFFFFF]">
-      <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-10 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+    <footer className="mt-16 border-t border-[#D6DFE2] bg-[#FFFFFF] lg:mt-24">
+      <div className="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-9 sm:px-6 md:flex-row md:items-center md:justify-between md:gap-6 md:py-10 lg:px-8">
         {/* Left Identity */}
-        <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-2.5">
+        <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-2.5 min-w-0">
           <a
             href="/"
             onClick={(e) => {
               e.preventDefault();
               onNavigate('/');
             }}
-            className="text-sm font-bold text-[#102026] hover:text-[#0F4C5C] whitespace-nowrap"
+            className="text-sm font-bold text-[#102026] hover:text-[#0F4C5C] whitespace-nowrap shrink-0"
           >
             {PROFILE.name}
           </a>
-          <span className="hidden text-[#D6DFE2] sm:inline" aria-hidden="true">
+          <span className="hidden text-[#94A6AD] sm:inline shrink-0" aria-hidden="true">
             ·
           </span>
-          <p className="text-sm text-[#4A626B]">{PROFILE.locationStatus}</p>
+          <p className="text-xs leading-relaxed text-[#4A626B] lg:text-sm">{PROFILE.locationStatus}</p>
         </div>
 
         {/* Right Actions */}
-        <div className="flex flex-wrap items-center gap-4 sm:gap-6">
+        <div className="flex flex-wrap items-center gap-4 lg:gap-6 shrink-0">
           <button
             type="button"
             onClick={onCopyEmail}
@@ -58,16 +58,6 @@ export function Footer({ onNavigate, onCopyEmail, emailCopied }: FooterProps) {
             className="inline-flex items-center gap-1 text-sm font-medium text-[#102026] transition-colors hover:text-[#0F4C5C] whitespace-nowrap"
           >
             <span>LinkedIn</span>
-            <ArrowUpRight className="h-3.5 w-3.5 text-[#4A626B]" aria-hidden="true" />
-          </a>
-
-          <a
-            href={PROFILE.resumeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-sm font-medium text-[#102026] transition-colors hover:text-[#0F4C5C] whitespace-nowrap"
-          >
-            <span>Resume (PDF)</span>
             <ArrowUpRight className="h-3.5 w-3.5 text-[#4A626B]" aria-hidden="true" />
           </a>
         </div>

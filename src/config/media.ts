@@ -27,8 +27,6 @@ export const PROFILE = {
   role: 'Product Manager',
   locationStatus: 'Based in Bengaluru · Targeting Product Manager Roles',
   email: 'gupta.gaurav.iitkgp@gmail.com',
-  resumeUrl:
-    'https://drive.google.com/file/d/1PkNAa0AXlT6hdB03-0DbqU939GRj3out/view?usp=sharing',
   linkedinUrl: 'https://www.linkedin.com/in/gaurav-gupta-6b69a022a/',
 } as const;
 

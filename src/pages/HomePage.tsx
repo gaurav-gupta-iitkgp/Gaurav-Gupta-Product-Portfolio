@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, FileText, Linkedin, Play } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowUpRight, Linkedin, Play } from 'lucide-react';
 import { MEDIA, PROFILE } from '../config/media';
 import { hasOptionalUrl } from '../utils/mediaHelpers';
 import type { AppRoute } from '../utils/navigation';
@@ -117,20 +117,6 @@ export function HomePage({ onNavigate, onOpenVideo }: HomePageProps) {
               <span>View Products</span>
               <ArrowDown className="h-4 w-4" aria-hidden="true" />
             </button>
-
-            <a
-              href={PROFILE.resumeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 rounded-lg border border-[#C6D3D8] bg-[#FFFFFF] px-4 py-3 text-sm font-semibold text-[#102026] shadow-[0_1px_2px_rgba(16,32,38,0.04)] transition-all duration-150 hover:border-[#0F4C5C] hover:bg-[#F3F8F9] hover:text-[#0F4C5C] whitespace-nowrap"
-            >
-              <FileText className="h-4 w-4 text-[#0F4C5C]" aria-hidden="true" />
-              <span>Resume (PDF)</span>
-              <ArrowUpRight
-                className="h-3.5 w-3.5 text-[#647D87] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#0F4C5C]"
-                aria-hidden="true"
-              />
-            </a>
 
             <a
               href={PROFILE.linkedinUrl}
